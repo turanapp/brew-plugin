@@ -1,0 +1,19 @@
+{
+  "api_version": 1,
+  "id": "turan.brew",
+  "name": "Homebrew",
+  "version": "0.1.0",
+  "description": "Browse, install, upgrade and uninstall Homebrew formulae and casks. Requires an existing Homebrew installation.",
+  "entrypoint": ["./turan-brew"],
+  "timeout_ms": 120000,
+  "commands": [
+    {
+      "id": "packages",
+      "title": "Homebrew Packages",
+      "keyword": "brew",
+      "view_id": "root",
+      "description": "Manage installed packages and search Homebrew."
+    }
+  ],
+  "permissions": ["process:brew", "network:homebrew-package-sources", "storage:homebrew-prefix"]
+}
